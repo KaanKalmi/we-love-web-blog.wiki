@@ -44,15 +44,22 @@ Sanne adviseerde om meerdere interviews te hebben lopen zodat je meer opties heb
 
 ### Agencies:
 **CV Screening:** Eerste stap is de CV screening.
+
 **Gesprek:** Bespreken van werkervaringen en verwachtingen.
-Code of School Opdrachten: Soms wordt gevraagd om code- of schoolopdrachten.
+
+**Code of School Opdrachten:** Soms wordt gevraagd om code- of schoolopdrachten.
+
 **Programmeeropdracht:** Vaak een thuisopdracht.
+
 **Meeloopdag:** Kijken of het klikt en of je jezelf daar ziet werken.
 
 ### Big Tech:
 **CV Screening:** Striktere CV screening door veel sollicitanten.
+
 **Recruiter Gesprek:** Gesprek met een recruiter.
+
 **Live Coding Interview:** Live coding sessies waar twee mensen meekijken.
+
 **Meerdere Ronden:** Drie tot vier live coding interviews en een gedragsinterview over soft skills.
 ***
 # Jad joubran
