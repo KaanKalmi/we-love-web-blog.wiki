@@ -23,7 +23,7 @@ Tips:
 2. Think about your language
 3. The product is the idea, not just the output
 
-
+***
 # Sanne Swagerman
 _24/05/2024_
 
@@ -54,7 +54,7 @@ Code of School Opdrachten: Soms wordt gevraagd om code- of schoolopdrachten.
 **Recruiter Gesprek:** Gesprek met een recruiter.
 **Live Coding Interview:** Live coding sessies waar twee mensen meekijken.
 **Meerdere Ronden:** Drie tot vier live coding interviews en een gedragsinterview over soft skills.
-
+***
 # Jad joubran
 __14/06/2024__
 
@@ -93,24 +93,28 @@ he recommends not to pay for ads early on! why? you don't know your customers ye
 - No ads* for developers
 - No affiliate marketing, the financial incentive removes trust
 - Don't be pushy
+
 ### Growth
 - Prioritize quality!
 - Do things that don't scale but make sure to work on them later. 
 - Investors can fuck you up early in your business
 - Don't outsource customer feedback its valuable feedback
 - Leave money on the table if you want to prioritize quality at times. 
+
 ### Financials
 - Keep costs low
 - you don't need VC funding
 - Quality is #1 priority not revenue
 - Free trial is just enough to show what the paid feature is. This way you'll get paid users
 - number of free users isn't important
+
 ### Values (for users)
 - Focus on quality
 - favor long term trust
 - no shady tricks for more profits
 - discounts hurt long term trust
 - no sense of urgency to upgrade
+
 ### Values (personal)
 - freedom
 - automation
@@ -118,6 +122,7 @@ he recommends not to pay for ads early on! why? you don't know your customers ye
 - you can't make all users happy
 
 ## How can you run your company
+
 ### Imposter syndrome
 - don't doubt yourself or your skills among high achieving individuals
 - It keeps you grounded if it's mild
